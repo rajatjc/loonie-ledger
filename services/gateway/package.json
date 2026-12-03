@@ -11,14 +11,14 @@
   "dependencies": {
     "express": "^5.1.0",
     "ioredis": "^6.1.0",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "optionalDependencies": {
     "node-pty": "^1.0.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.2",
-    "@types/node": "^22.15.0",
+    "@types/node": "^22.20.7",
     "@types/ws": "^8.18.1",
     "typescript": "^7.0.2"
   }
